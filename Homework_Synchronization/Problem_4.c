@@ -64,7 +64,7 @@ void* thread_C(void* arg) {
 	return NULL;
 }
 
-int main(void) {
+int main() {
 	pthread_t threads[3];
 	int ret;
 

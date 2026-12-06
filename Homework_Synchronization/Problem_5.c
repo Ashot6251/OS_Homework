@@ -65,7 +65,7 @@ void* print_job(void* arg) {
 	return NULL;
 }
 
-int main(void) {
+int main() {
 	pthread_t threads[N];
 	int ids[N];
 	int ret;
